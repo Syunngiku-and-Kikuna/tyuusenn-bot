@@ -17,10 +17,10 @@ class Roles():
 class Channels():
     important_log: int = 1
     nitice: int = 1214606886771494985
-    bot_test_oubosyaitirann: int = 1
-    bot_test_otosidama: int = 1
-    ryokuousyoku_osirase: int = 1
-    syunngikusityousya_osirase: int = 1
+    bot_test_oubosyaitirann: int = 1587062496693456906
+    bot_test_otosidama: int = 1587056918302556180
+    ryokuousyoku_osirase: int = 1587411832304566384
+    syunngikusityousya_osirase: int = 979736389405016088
 
 
 class Categories():
