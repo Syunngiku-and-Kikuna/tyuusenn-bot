@@ -18,7 +18,7 @@ class O_Oubo(View):
     async def o_oubo_button(self, interaction: Interaction, button: Button):
         userdb = session.query(User).filter_by(userid=interaction.user.id).first()
         if not userdb:
-            userdb = User(userid=interaction.user.id, username=interaction.user.name)
+            userdb = User(userid=interaction.user.id, username=interaction.user.name, displayname=interaction.user.display_name)
             session.add(userdb)
             session.commit()
             session.refresh(userdb)
