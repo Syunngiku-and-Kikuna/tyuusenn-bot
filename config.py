@@ -11,12 +11,12 @@ class Roles():
     rsc8: int = 1
     rsc9: int = 1
     rsc10: int = 1
-    administrater_role_id: int = 1215981050292080640  # 鯖管理者ロールID
+    administrater_role_id: int = 1480464285090971648  # 鯖管理者ロールID
 
 
 class Channels():
     important_log: int = 1
-    nitice: int = 1214606886771494985
+    nitice: int = 1480885909259030619
     bot_test_oubosyaitirann: int = 1587062496693456906
     bot_test_otosidama: int = 1587056918302556180
     ryokuousyoku_osirase: int = 1587411832304566384
