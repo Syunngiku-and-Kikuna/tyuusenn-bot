@@ -3,7 +3,7 @@ from sqlalchemy import Column, Integer, String, create_engine
 from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
 
-DATABASE_URL = 'sqlite:///database/users.db'  # データベースの種類と名前をここで指定できます
+DATABASE_URL = 'sqlite:///database/users-otosidama.db'  # データベースの種類と名前をここで指定できます
 engine = create_engine(DATABASE_URL)  # データベースエンジンを作成
 Base = declarative_base()            # データベースの親クラスを作成
 
@@ -14,6 +14,7 @@ class User(Base):
     userid = Column(Integer)
     username = Column(String)
     displayname = Column(String)
+    tyuusennoubo = Column(Integer, default=0)
 
 
 Base.metadata.create_all(engine)

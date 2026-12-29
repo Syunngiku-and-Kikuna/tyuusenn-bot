@@ -11,15 +11,20 @@ class Roles():
     rsc8: int = 1
     rsc9: int = 1
     rsc10: int = 1
-    administrater_role_id: int = 1006568446449958913  # 鯖管理者ロールID
+    administrater_role_id: int = 1215981050292080640  # 鯖管理者ロールID
 
 
 class Channels():
     important_log: int = 1
+    nitice: int = 1214606886771494985
+    bot_test_oubosyaitirann: int = 1
+    bot_test_otosidama: int = 1
+    ryokuousyoku_osirase: int = 1
+    syunngikusityousya_osirase: int = 1
 
 
 class Categories():
-    announcement: int = 1  
+    announcement: int = 1
 
 
 def load_token() -> str:
@@ -30,9 +35,10 @@ def load_token() -> str:
 
 class Config:
     token: str = load_token()
-    role: Roles = Roles()
-    channel: Channels = Channels()
-    category: Categories = Categories()
+    roles: Roles = Roles()
+    channels: Channels = Channels()
+    categories: Categories = Categories()
+    syunngiku_id: int = 616138475372281859
 
 
 config = Config()
